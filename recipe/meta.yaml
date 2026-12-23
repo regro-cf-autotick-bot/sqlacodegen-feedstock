@@ -1,6 +1,6 @@
 {% set name = "sqlacodegen" %}
-{% set version = "5.0.0" %}
-{% set sha256 = "8add845f297f691c1d599a4447350782252b602c4ab70aab4cc0f403bcb3b47b" %}
+{% set version = "5.0.1" %}
+{% set sha256 = "52786f5a761f045bc0a4650333c6c25a4c71da38f7691615704892b14d2f1559" %}
 
 package:
   name: {{ name|lower }}
